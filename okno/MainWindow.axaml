@@ -7,7 +7,8 @@
         Title="Drugie okno Andrzeja"
         Width="600" Height="400"
         WindowStartupLocation="CenterScreen">
-    <TextBlock Text="Warsztat" FontSize="40" FontWeight="Bold" Foreground="Blue"
-               HorizontalAlignment="Center"
-               VerticalAlignment="Center" />
+    <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="8">
+        <TextBlock Text="Warsztat" FontSize="40" FontWeight="Bold" Foreground="Blue" />
+        <TextBlock Text="Zbudowane z agentem" />
+    </StackPanel>
 </Window>
