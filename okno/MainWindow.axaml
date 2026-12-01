@@ -14,5 +14,6 @@
         <TextBox Watermark="Wpisz tekst" HorizontalAlignment="Stretch" />
         <Button Content="Kliknij mnie" HorizontalAlignment="Center" />
         <Slider Minimum="0" Maximum="100" Value="50" />
+        <CheckBox Content="Zgadzam sie" />
     </StackPanel>
 </Window>
