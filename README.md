@@ -15,3 +15,4 @@ Okno zbudowane szablonem Avalonia, zmieniane przez agenta — 15 zmian, każda z
 4. Okno na środku ekranu — diff 3 linijki, rozumiem 3/3
 5. Większy napis (FontSize 40) — diff 2 linijki, rozumiem 2/2
 6. Pogrubiony napis — diff 2 linijki, rozumiem 2/2
+7. Niebieski kolor napisu — diff 2 linijki, rozumiem 2/2
