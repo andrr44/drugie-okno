@@ -9,3 +9,4 @@ Okno zbudowane szablonem Avalonia, zmieniane przez agenta — 15 zmian, każda z
 
 ## Zmiany wprowadzone przez agenta
 
+1. Wstaw napis „Warsztat" — diff 3 linijki, rozumiem 3/3
