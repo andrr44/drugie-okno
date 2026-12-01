@@ -7,7 +7,7 @@
         Title="Drugie okno Andrzeja"
         Width="600" Height="400"
         WindowStartupLocation="CenterScreen">
-    <TextBlock Text="Warsztat" FontSize="40"
+    <TextBlock Text="Warsztat" FontSize="40" FontWeight="Bold"
                HorizontalAlignment="Center"
                VerticalAlignment="Center" />
 </Window>
