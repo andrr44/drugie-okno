@@ -19,3 +19,4 @@ Okno zbudowane szablonem Avalonia, zmieniane przez agenta — 15 zmian, każda z
 8. Drugi napis pod spodem — diff 7 linijek, rozumiem 7/7
 9. Przycisk pod napisami — diff 1 linijka, rozumiem 1/1
 10. Pole tekstowe nad przyciskiem — diff 1 linijka, rozumiem 1/1
+11. Jasnoszare tło okna — diff 3 linijki, rozumiem 3/3
