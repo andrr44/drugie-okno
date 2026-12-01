@@ -12,3 +12,4 @@ Okno zbudowane szablonem Avalonia, zmieniane przez agenta — 15 zmian, każda z
 1. Wstaw napis „Warsztat" — diff 3 linijki, rozumiem 3/3
 2. Zmiana tytułu okna — diff 1 linijka, rozumiem 1/1
 3. Zmiana rozmiaru okna na 600x400 — diff 3 linijki, rozumiem 3/3
+4. Okno na środku ekranu — diff 3 linijki, rozumiem 3/3
