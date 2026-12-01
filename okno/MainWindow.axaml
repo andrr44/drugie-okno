@@ -10,5 +10,6 @@
     <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="8">
         <TextBlock Text="Warsztat" FontSize="40" FontWeight="Bold" Foreground="Blue" />
         <TextBlock Text="Zbudowane z agentem" />
+        <Button Content="Kliknij mnie" HorizontalAlignment="Center" />
     </StackPanel>
 </Window>
