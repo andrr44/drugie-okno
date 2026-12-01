@@ -23,3 +23,4 @@ Okno zbudowane szablonem Avalonia, zmieniane przez agenta — 15 zmian, każda z
 12. Suwak pod przyciskiem — diff 1 linijka, rozumiem 1/1
 13. Checkbox zgody — diff 1 linijka, rozumiem 1/1
 14. Ciemny motyw aplikacji — diff 2 linijki, rozumiem 2/2
+15. Kliknięcie przycisku zmienia napis — diff 13 linijek, rozumiem 13/13

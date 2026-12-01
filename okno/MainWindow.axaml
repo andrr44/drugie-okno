@@ -12,7 +12,7 @@
         <TextBlock Text="Warsztat" FontSize="40" FontWeight="Bold" Foreground="Blue" />
         <TextBlock Text="Zbudowane z agentem" />
         <TextBox Watermark="Wpisz tekst" HorizontalAlignment="Stretch" />
-        <Button Content="Kliknij mnie" HorizontalAlignment="Center" />
+        <Button Content="Kliknij mnie" HorizontalAlignment="Center" Click="OnButtonClick" />
         <Slider Minimum="0" Maximum="100" Value="50" />
         <CheckBox Content="Zgadzam sie" />
     </StackPanel>
